@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="223" viewBox="0 0 336 223" role="img" aria-labelledby="title description">
+  <title id="title">20時間・不確実性</title>
+  <desc id="description">累計 20 / 35 時間。兆候を見つける → リスクか課題か判断 → 対応と担当を決める</desc>
+  <rect x="0.5" y="0.5" width="335" height="222" rx="14" fill="#f5f8fb" stroke="#d4e0ea"/>
+  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
+    <text x="19" y="34" fill="#172a40" font-size="21" font-weight="740" text-anchor="start">20時間・不確実性</text>
+    <text x="19" y="63" fill="#126654" font-size="17" font-weight="740" text-anchor="start">20 / 35 時間</text>
+    <rect x="19" y="77" width="39" height="13" rx="3" fill="#126654" stroke="none"/>
+    <text x="38.5" y="111" fill="#486071" font-size="13" font-weight="640" text-anchor="middle">5</text>
+    <rect x="62" y="77" width="39" height="13" rx="3" fill="#126654" stroke="none"/>
+    <text x="81.5" y="111" fill="#486071" font-size="13" font-weight="640" text-anchor="middle">10</text>
+    <rect x="105" y="77" width="39" height="13" rx="3" fill="#126654" stroke="none"/>
+    <text x="124.5" y="111" fill="#486071" font-size="13" font-weight="640" text-anchor="middle">15</text>
+    <rect x="148" y="77" width="39" height="13" rx="3" fill="#126654" stroke="none"/>
+    <text x="167.5" y="111" fill="#486071" font-size="13" font-weight="640" text-anchor="middle">20</text>
+    <rect x="191" y="77" width="39" height="13" rx="3" fill="#dce9e5" stroke="none"/>
+    <text x="210.5" y="111" fill="#486071" font-size="13" font-weight="640" text-anchor="middle">25</text>
+    <rect x="234" y="77" width="39" height="13" rx="3" fill="#dce9e5" stroke="none"/>
+    <text x="253.5" y="111" fill="#486071" font-size="13" font-weight="640" text-anchor="middle">30</text>
+    <rect x="277" y="77" width="39" height="13" rx="3" fill="#dce9e5" stroke="none"/>
+    <text x="296.5" y="111" fill="#486071" font-size="13" font-weight="640" text-anchor="middle">35</text>
+    <circle cx="26" cy="136" r="4" fill="#126654"/>
+    <text x="40" y="140" fill="#172a40" font-size="15" font-weight="600" text-anchor="start">兆候を見つける</text>
+    <circle cx="26" cy="165" r="4" fill="#126654"/>
+    <text x="40" y="169" fill="#172a40" font-size="15" font-weight="600" text-anchor="start">リスクか課題か判断</text>
+    <circle cx="26" cy="194" r="4" fill="#126654"/>
+    <text x="40" y="198" fill="#172a40" font-size="15" font-weight="600" text-anchor="start">対応と担当を決める</text>
+  </g>
+</svg>

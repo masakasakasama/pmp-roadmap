@@ -1,14 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-labelledby="title">
-  <title id="title">学士号ルートの受験資格</title>
-  <rect width="900" height="190" rx="16" fill="#f0f6f5"/>
-  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#173d3a">
-    <text x="450" y="49" font-size="29" font-weight="700">学士号ルートの受験資格</text>
-    <rect x="24" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
-  <text x="150" y="122" font-size="26">学士号</text>
-<rect x="324" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
-  <text x="450" y="122" font-size="26">PM経験 36か月</text>
-<rect x="624" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
-  <text x="750" y="122" font-size="26">PM教育 35時間</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+  <title id="title">学士ルートの受験資格</title>
+  <desc id="description">学士号を確認 → 重複なしの経験、36か月 → 適格なPM研修、35時間</desc>
+  <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f5f8fb" stroke="#d4e0ea"/>
+  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
+    <text x="19" y="34" fill="#172a40" font-size="21" font-weight="740" text-anchor="start">学士ルートの受験資格</text>
+    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="70" r="13" fill="#eaf0f8"/>
+    <text x="32" y="75" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">+</text>
+    <text x="64" y="76" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">学士号を確認</text>
+    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="115" r="13" fill="#eaf0f8"/>
+    <text x="32" y="120" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">+</text>
+    <text x="64" y="121" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">重複なしの経験</text>
+    <text x="305" y="120" fill="#25456b" font-size="13" font-weight="720" text-anchor="end">36か月</text>
+    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="160" r="13" fill="#eaf0f8"/>
+    <text x="32" y="165" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">+</text>
+    <text x="64" y="166" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">適格なPM研修</text>
+    <text x="305" y="165" fill="#25456b" font-size="13" font-weight="720" text-anchor="end">35時間</text>
   </g>
-
 </svg>

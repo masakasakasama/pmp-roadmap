@@ -1,14 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-labelledby="title">
-  <title id="title">模試の結果を学習に反映</title>
-  <rect width="900" height="190" rx="16" fill="#f0f6f5"/>
-  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#173d3a">
-    <text x="450" y="49" font-size="29" font-weight="700">模試の結果を学習に反映</text>
-    <rect x="24" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
-  <text x="150" y="122" font-size="26">中盤の模試</text>
-<rect x="324" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
-  <text x="450" y="122" font-size="26">誤答分析・再演習</text>
-<rect x="624" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
-  <text x="750" y="122" font-size="26">終盤の模試・確認</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="242" viewBox="0 0 336 242" role="img" aria-labelledby="title description">
+  <title id="title">得点を次の学習につなげる</title>
+  <desc id="description">中盤模試、約55%時点 → 誤答と迷った正答を分類 → 終盤模試、約85%時点 → 時間と得点を再確認</desc>
+  <rect x="0.5" y="0.5" width="335" height="241" rx="14" fill="#f5f8fb" stroke="#d4e0ea"/>
+  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
+    <text x="19" y="34" fill="#172a40" font-size="21" font-weight="740" text-anchor="start">得点を次の学習につなげる</text>
+    <path d="M32 70 L32 205" stroke="#b6c7d5" stroke-width="2" stroke-linecap="round"/>
+    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="70" r="13" fill="#fcf1df"/>
+    <text x="32" y="75" fill="#85581c" font-size="13" font-weight="760" text-anchor="middle">1</text>
+    <text x="64" y="76" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">中盤模試</text>
+    <text x="305" y="75" fill="#85581c" font-size="13" font-weight="720" text-anchor="end">約55%時点</text>
+    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="115" r="13" fill="#fcf1df"/>
+    <text x="32" y="120" fill="#85581c" font-size="13" font-weight="760" text-anchor="middle">2</text>
+    <text x="64" y="121" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">誤答と迷った正答を分類</text>
+    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="160" r="13" fill="#fcf1df"/>
+    <text x="32" y="165" fill="#85581c" font-size="13" font-weight="760" text-anchor="middle">3</text>
+    <text x="64" y="166" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">終盤模試</text>
+    <text x="305" y="165" fill="#85581c" font-size="13" font-weight="720" text-anchor="end">約85%時点</text>
+    <rect x="53" y="188" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="205" r="13" fill="#fcf1df"/>
+    <text x="32" y="210" fill="#85581c" font-size="13" font-weight="760" text-anchor="middle">4</text>
+    <text x="64" y="211" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">時間と得点を再確認</text>
   </g>
-  <path d="M283 114h34m-9-9 9 9-9 9m275-9h34m-9-9 9 9-9 9" fill="none" stroke="#146559" stroke-width="3"/>
 </svg>

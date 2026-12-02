@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="219" viewBox="0 0 336 219" role="img" aria-labelledby="title description">
+  <title id="title">ハイブリッドの組み立て</title>
+  <desc id="description">法規の認証は固定の条件と承認で管理する。HMIの画面改善は反復とフィードバックで進め、依存関係と判断範囲を統合する。</desc>
+  <rect x="0.5" y="0.5" width="335" height="218" rx="14" fill="#f5f8fb" stroke="#d4e0ea"/>
+  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
+    <text x="19" y="34" fill="#172a40" font-size="21" font-weight="740" text-anchor="start">ハイブリッドの組み立て</text>
+    <rect x="19" y="56" width="144" height="66" rx="8" fill="#e7f3ee" stroke="none"/>
+    <text x="91" y="84" fill="#126654" font-size="16" font-weight="750" text-anchor="middle">法規の認証</text>
+    <text x="91" y="107" fill="#486071" font-size="14" font-weight="600" text-anchor="middle">固定の条件と承認</text>
+    <path d="M91 122 L168 154" stroke="#b6c7d5" stroke-width="2" stroke-linecap="round"/>
+    <rect x="173" y="56" width="144" height="66" rx="8" fill="#efedf8" stroke="none"/>
+    <text x="245" y="84" fill="#54468a" font-size="16" font-weight="750" text-anchor="middle">HMIの画面改善</text>
+    <text x="245" y="107" fill="#486071" font-size="14" font-weight="600" text-anchor="middle">反復とフィードバック</text>
+    <path d="M245 122 L168 154" stroke="#b6c7d5" stroke-width="2" stroke-linecap="round"/>
+    <rect x="19" y="155" width="298" height="42" rx="7" fill="#fff" stroke="#d4e0ea"/>
+    <text x="168" y="182" fill="#172a40" font-size="16" font-weight="740" text-anchor="middle">依存関係と判断範囲を統合する</text>
+  </g>
+</svg>

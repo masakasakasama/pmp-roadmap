@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="332" viewBox="0 0 336 332" role="img" aria-labelledby="title description">
+  <title id="title">受験までの全体像</title>
+  <desc id="description">資格を確認、3時間 → 研修を修了、35時間 → 受験を申請、8時間 → 3領域を学ぶ、30時間 → 模試で弱点を補強、18時間 → 受験を準備、4時間</desc>
+  <rect x="0.5" y="0.5" width="335" height="331" rx="14" fill="#f5f8fb" stroke="#d4e0ea"/>
+  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
+    <text x="19" y="34" fill="#172a40" font-size="21" font-weight="740" text-anchor="start">受験までの全体像</text>
+    <path d="M32 70 L32 295" stroke="#b6c7d5" stroke-width="2" stroke-linecap="round"/>
+    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="70" r="13" fill="#eaf0f8"/>
+    <text x="32" y="75" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">1</text>
+    <text x="64" y="76" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">資格を確認</text>
+    <text x="305" y="75" fill="#25456b" font-size="13" font-weight="720" text-anchor="end">3時間</text>
+    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="115" r="13" fill="#eaf0f8"/>
+    <text x="32" y="120" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">2</text>
+    <text x="64" y="121" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">研修を修了</text>
+    <text x="305" y="120" fill="#25456b" font-size="13" font-weight="720" text-anchor="end">35時間</text>
+    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="160" r="13" fill="#eaf0f8"/>
+    <text x="32" y="165" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">3</text>
+    <text x="64" y="166" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">受験を申請</text>
+    <text x="305" y="165" fill="#25456b" font-size="13" font-weight="720" text-anchor="end">8時間</text>
+    <rect x="53" y="188" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="205" r="13" fill="#eaf0f8"/>
+    <text x="32" y="210" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">4</text>
+    <text x="64" y="211" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">3領域を学ぶ</text>
+    <text x="305" y="210" fill="#25456b" font-size="13" font-weight="720" text-anchor="end">30時間</text>
+    <rect x="53" y="233" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="250" r="13" fill="#eaf0f8"/>
+    <text x="32" y="255" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">5</text>
+    <text x="64" y="256" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">模試で弱点を補強</text>
+    <text x="305" y="255" fill="#25456b" font-size="13" font-weight="720" text-anchor="end">18時間</text>
+    <rect x="53" y="278" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
+    <circle cx="32" cy="295" r="13" fill="#eaf0f8"/>
+    <text x="32" y="300" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">6</text>
+    <text x="64" y="301" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">受験を準備</text>
+    <text x="305" y="300" fill="#25456b" font-size="13" font-weight="720" text-anchor="end">4時間</text>
+  </g>
+</svg>
