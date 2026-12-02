@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f8">
+  <title>PMP 学習ロードマップ</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="firebase-config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header><h1>PMP 学習ロードマップ</h1></header>
+    <section class="panel overview" aria-labelledby="current-phase">
+      <p class="eyebrow">現在のフェーズ</p>
+      <h2 id="current-phase"></h2>
+      <div id="overall"></div>
+      <div class="dashboard">
+        <section><h3>今週のタスク</h3><div id="this-week"></div></section>
+        <section><h3>次のマイルストーン</h3><div id="milestone"></div></section>
+      </div>
+    </section>
+    <details id="settings" class="panel">
+      <summary>設定</summary>
+      <form id="settings-form">
+        <div class="fields">
+          <label>目標試験日<input type="date" name="exam"></label>
+          <label>学習時間（時間／週）<input type="number" name="hours" min="3" max="30" required></label>
+          <label>模試の目標（%）<input type="number" name="target" min="1" max="100" required></label>
+        </div>
+        <p class="note">模試の目標は学習用の目安です。PMI公式の合格基準とは異なります。</p>
+        <button>設定を保存</button>
+      </form>
+      <div class="sync"><p id="sync-status" role="status">この端末に保存</p><button type="button" id="auth" hidden>Google でログイン</button></div>
+    </details>
+    <details class="panel">
+      <summary>週次計画</summary>
+      <p id="capacity"></p>
+      <button type="button" id="rebase">今日から計画を作り直す</button>
+      <p id="plan-status" role="status"></p>
+      <div id="weekly"></div>
+    </details>
+    <details class="panel" id="roadmap-section">
+      <summary>詳細ロードマップ</summary>
+      <div id="roadmap"></div>
+    </details>
+    <details class="panel">
+      <summary>模擬試験</summary>
+      <form id="mock-form">
+        <div class="fields">
+          <label>受験日<input type="date" name="day" required></label>
+          <label>得点（%）<input type="number" name="score" min="0" max="100" step="0.1" required></label>
+        </div>
+        <button>模試を記録</button>
+      </form>
+      <ul id="mock-results"></ul>
+    </details>
+    <details class="panel">
+      <summary id="archive-title">完了済み</summary>
+      <div id="archive"></div>
+    </details>
+  </main>
+</body>
+</html>

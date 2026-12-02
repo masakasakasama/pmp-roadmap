@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-labelledby="title">
+  <title id="title">申請書と監査に備える</title>
+  <rect width="900" height="190" rx="16" fill="#f0f6f5"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#173d3a">
+    <text x="450" y="49" font-size="29" font-weight="700">申請書と監査に備える</text>
+    <rect x="24" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
+  <text x="150" y="122" font-size="26">案件を棚卸し</text>
+<rect x="324" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
+  <text x="450" y="122" font-size="26">英語で経験を記述</text>
+<rect x="624" y="75" width="252" height="77" rx="14" fill="#e1efec" stroke="#a1bdb7"/>
+  <text x="750" y="122" font-size="26">証憑を用意・申請</text>
+  </g>
+  <path d="M283 114h34m-9-9 9 9-9 9m275-9h34m-9-9 9 9-9 9" fill="none" stroke="#146559" stroke-width="3"/>
+</svg>
