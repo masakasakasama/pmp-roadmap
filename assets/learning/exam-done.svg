@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
   <title id="title">受験当日の流れ</title>
   <desc id="description">本人確認・受付 → ルールに従って受験 → 結果の案内を確認</desc>
-  <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f5f8fb" stroke="#d4e0ea"/>
+  <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
   <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#172a40" font-size="21" font-weight="740" text-anchor="start">受験当日の流れ</text>
-    <path d="M32 70 L32 160" stroke="#b6c7d5" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
-    <circle cx="32" cy="70" r="13" fill="#eaf0f8"/>
-    <text x="32" y="75" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">本人確認・受付</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
-    <circle cx="32" cy="115" r="13" fill="#eaf0f8"/>
-    <text x="32" y="120" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">ルールに従って受験</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fff" stroke="#e0e8ef"/>
-    <circle cx="32" cy="160" r="13" fill="#eaf0f8"/>
-    <text x="32" y="165" fill="#25456b" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#172a40" font-size="16" font-weight="600" text-anchor="start">結果の案内を確認</text>
+    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">受験当日の流れ</text>
+    <path d="M32 70 L32 160" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
+    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
+    <circle cx="32" cy="70" r="13" fill="#e6eee3"/>
+    <text x="32" y="75" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">1</text>
+    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">本人確認・受付</text>
+    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
+    <circle cx="32" cy="115" r="13" fill="#e6eee3"/>
+    <text x="32" y="120" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">2</text>
+    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">ルールに従って受験</text>
+    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
+    <circle cx="32" cy="160" r="13" fill="#e6eee3"/>
+    <text x="32" y="165" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">3</text>
+    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">結果の案内を確認</text>
   </g>
 </svg>

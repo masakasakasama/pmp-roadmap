@@ -3,7 +3,10 @@
 (() => {
   const roadmap = document.getElementById("roadmap");
   const archive = document.getElementById("archive");
-  const roadmapPanel = document.getElementById("roadmap-section");
+  const studyRoom = document.getElementById("study-room");
+  const studyLink = document.getElementById("open-study");
+  const taskById = new Map(tasks.map(task => [task.id, task]));
+  const domainNames = { people: "人", process: "プロセス", business: "ビジネス環境" };
 
   function make(tag, text, className) {
     const node = document.createElement(tag);
@@ -113,6 +116,12 @@
 
   function buildUnit(key, unit, archived) {
     const details = disclosure(archived ? "教材を見直す" : "図解と学習・確認問題", "study-unit");
+    const content = buildLesson(key, unit);
+    details.append(content);
+    return details;
+  }
+
+  function buildLesson(key, unit) {
     const content = make("div", undefined, "study-unit__body");
     const answer = disclosure("解答と解説を見る", "study-answer");
     answer.append(make("p", unit.answer));
@@ -121,8 +130,7 @@
     content.append(diagram("learning/" + key), make("p", unit.lesson),
       labeledParagraph("実践すること", unit.exercise, "study-exercise"), question);
     if (studyContent.domains[key]) content.append(buildDomain(key, studyContent.domains[key]));
-    details.append(content);
-    return details;
+    return content;
   }
 
   function decorateUnits(container, archived) {
@@ -152,13 +160,140 @@
     decorateUnits(roadmap, false);
   }
 
-  document.getElementById("open-study").addEventListener("click", () => { roadmapPanel.open = true; });
+  function link(text, href, className) {
+    const anchor = make("a", text, className);
+    anchor.href = href;
+    return anchor;
+  }
+
+  function readCompletion(key) {
+    return Boolean(archive.querySelector(`input[data-task="${key}"]`));
+  }
+
+  function updateStudyLinks() {
+    const first = document.querySelector("#this-week input[data-task], #roadmap input[data-task]");
+    studyLink.href = first ? "#study/" + first.dataset.task : "#study";
+    studyLink.textContent = first ? "学習を始める" : "教材を復習する";
+    for (const anchor of studyRoom.querySelectorAll(".lesson-row[data-key]")) {
+      anchor.querySelector("small").textContent = readCompletion(anchor.dataset.key) ? "完了" : "";
+    }
+    const mark = studyRoom.querySelector("button[data-complete-task]");
+    if (mark) {
+      const completed = readCompletion(mark.dataset.completeTask);
+      mark.textContent = completed ? "完了済み" : "この単元を完了にする";
+      mark.disabled = completed;
+    }
+  }
+
+  function studyHeader(title, parent, parentRoute) {
+    const header = make("header", undefined, "reader-header");
+    const heading = make("h1", title);
+    heading.tabIndex = -1;
+    header.append(link("← " + parent, parentRoute, "reader-back"), heading);
+    return header;
+  }
+
+  function buildCatalog() {
+    const catalog = make("div", undefined, "reader-catalog");
+    catalog.append(studyHeader("学習教材", "ホーム", "#home"));
+    const columns = make("div", undefined, "catalog-columns");
+    const list = make("section", undefined, "catalog-list");
+    list.append(make("h2", "目次"));
+    const nextKey = document.querySelector("#this-week input[data-task], #roadmap input[data-task]")?.dataset.task;
+    for (const [index, [title, , items]] of phases.entries()) {
+      const phase = disclosure("", "catalog-phase");
+      const heading = phase.firstElementChild;
+      heading.append(make("span", String(index + 1).padStart(2, "0"), "catalog-number"),
+        make("span", title), make("small", `${items.length}単元`));
+      phase.open = items.some(([id]) => id === nextKey);
+      const rows = make("div", undefined, "lesson-rows");
+      for (const [id, , title] of items) {
+        const row = link(title, "#study/" + id, "lesson-row");
+        row.dataset.key = id;
+        row.append(make("small"));
+        rows.append(row);
+      }
+      phase.append(rows);
+      list.append(phase);
+    }
+    const overview = disclosure("学習の全体図", "reader-overview");
+    overview.append(diagram("learning/overview"));
+    const practice = make("div", undefined, "catalog-aside");
+    practice.append(make("h2", "ケース演習"));
+    const shortcuts = make("div", undefined, "practice-links");
+    for (const [key, title] of Object.entries(domainNames)) {
+      shortcuts.append(link(`${title}・${studyContent.domains[key].length}問`, "#study/" + key + "/1"));
+    }
+    practice.append(shortcuts, overview);
+    columns.append(list, practice);
+    catalog.append(columns);
+    return catalog;
+  }
+
+  function buildReader(task, topicNumber) {
+    const reader = make("article", undefined, "reader-lesson");
+    const topic = studyContent.domains[task.id]?.[topicNumber - 1];
+    const content = make("div", undefined, "reader-content");
+    const navigation = make("nav", undefined, "reader-navigation");
+    navigation.setAttribute("aria-label", "前後の単元");
+    if (topic) {
+      const topics = studyContent.domains[task.id];
+      reader.append(studyHeader(topic.title, "教材の目次", "#study"));
+      content.append(make("p", `${domainNames[task.id]} ／ ${topicNumber} / ${topics.length}問`, "reader-context"));
+      const review = disclosure("復習用の図解と要点", "study-answer reader-review");
+      review.append(diagram("learning/" + task.id + "-" + String(topicNumber).padStart(2, "0")), make("p", topic.rule));
+      content.append(buildQuestion(topic), review);
+      if (topicNumber > 1) navigation.append(link("← 前の問題", `#study/${task.id}/${topicNumber - 1}`));
+      if (topicNumber < topics.length) navigation.append(link("次の問題 →", `#study/${task.id}/${topicNumber + 1}`, "reader-next"));
+    } else {
+      reader.append(studyHeader(task.title, "教材の目次", "#study"));
+      content.append(make("p", task.phase, "reader-context"), buildLesson(task.id, studyContent.units[task.id]));
+      const mark = make("button", "この単元を完了にする", "primary-button");
+      mark.type = "button";
+      mark.dataset.completeTask = task.id;
+      mark.addEventListener("click", () => {
+        roadmap.querySelector(`input[data-task="${task.id}"]`)?.click();
+        updateStudyLinks();
+      });
+      content.append(mark);
+      const index = tasks.indexOf(task);
+      if (index > 0) navigation.append(link("← 前の単元", "#study/" + tasks[index - 1].id));
+      if (index + 1 < tasks.length) navigation.append(link("次の単元 →", "#study/" + tasks[index + 1].id, "reader-next"));
+    }
+    reader.append(content, navigation);
+    return reader;
+  }
+
+  function showStudyRoute() {
+    const [route, key, topic] = location.hash.slice(1).split("/");
+    const active = route === "study";
+    document.querySelector(".home-screen").hidden = active;
+    document.querySelector(".detail-stack").hidden = active;
+    const wasStudying = !studyRoom.hidden;
+    studyRoom.hidden = !active;
+    if (!active) {
+      if (wasStudying && (!route || route === "home")) window.scrollTo(0, 0);
+      return;
+    }
+    const task = taskById.get(key);
+    studyRoom.replaceChildren(task ? buildReader(task, Number(topic)) : buildCatalog());
+    updateStudyLinks();
+    window.scrollTo(0, 0);
+    studyRoom.querySelector("h1").focus({ preventScroll: true });
+  }
+
+  window.addEventListener("hashchange", showStudyRoute);
 
   for (const [container, decorate] of [
     [roadmap, decorateRoadmap], [archive, () => decorateUnits(archive, true)]
   ]) {
     decorate();
-    const observer = new MutationObserver(decorate);
+    const observer = new MutationObserver(() => {
+      decorate();
+      updateStudyLinks();
+    });
     observer.observe(container, { childList: true });
   }
+  updateStudyLinks();
+  showStudyRoute();
 })();

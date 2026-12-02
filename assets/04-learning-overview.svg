@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="215" viewBox="0 0 336 215" role="img" aria-labelledby="title description">
   <title id="title">2026年版 ECO の配分</title>
   <desc id="description">人33%、プロセス41%、ビジネス環境26%。予測型は約40%。残りはアジャイル・ハイブリッド。</desc>
-  <rect x="0.5" y="0.5" width="335" height="214" rx="14" fill="#f5f8fb" stroke="#d4e0ea"/>
+  <rect x="0.5" y="0.5" width="335" height="214" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
   <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#172a40" font-size="21" font-weight="740" text-anchor="start">2026年版 ECO の配分</text>
-    <rect x="19" y="54" width="96.34" height="17" rx="4" fill="#126654" stroke="none"/>
-    <circle cx="27" cy="98" r="5" fill="#126654"/>
-    <text x="42" y="103" fill="#172a40" font-size="17" font-weight="600" text-anchor="start">人</text>
-    <text x="316" y="103" fill="#126654" font-size="18" font-weight="760" text-anchor="end">33%</text>
-    <rect x="117.34" y="54" width="120.18" height="17" rx="4" fill="#25456b" stroke="none"/>
-    <circle cx="27" cy="130" r="5" fill="#25456b"/>
-    <text x="42" y="135" fill="#172a40" font-size="17" font-weight="600" text-anchor="start">プロセス</text>
-    <text x="316" y="135" fill="#25456b" font-size="18" font-weight="760" text-anchor="end">41%</text>
-    <rect x="239.52" y="54" width="75.48" height="17" rx="4" fill="#54468a" stroke="none"/>
-    <circle cx="27" cy="162" r="5" fill="#54468a"/>
-    <text x="42" y="167" fill="#172a40" font-size="17" font-weight="600" text-anchor="start">ビジネス環境</text>
-    <text x="316" y="167" fill="#54468a" font-size="18" font-weight="760" text-anchor="end">26%</text>
-    <text x="19" y="195" fill="#486071" font-size="14" font-weight="600" text-anchor="start">予測型 約40% ／ 他はアジャイル・混合型</text>
+    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">2026年版 ECO の配分</text>
+    <rect x="19" y="54" width="96.34" height="17" rx="4" fill="#397c64" stroke="none"/>
+    <circle cx="27" cy="98" r="5" fill="#397c64"/>
+    <text x="42" y="103" fill="#212820" font-size="17" font-weight="600" text-anchor="start">人</text>
+    <text x="316" y="103" fill="#397c64" font-size="18" font-weight="760" text-anchor="end">33%</text>
+    <rect x="117.34" y="54" width="120.18" height="17" rx="4" fill="#245c49" stroke="none"/>
+    <circle cx="27" cy="130" r="5" fill="#245c49"/>
+    <text x="42" y="135" fill="#212820" font-size="17" font-weight="600" text-anchor="start">プロセス</text>
+    <text x="316" y="135" fill="#245c49" font-size="18" font-weight="760" text-anchor="end">41%</text>
+    <rect x="239.52" y="54" width="75.48" height="17" rx="4" fill="#61547e" stroke="none"/>
+    <circle cx="27" cy="162" r="5" fill="#61547e"/>
+    <text x="42" y="167" fill="#212820" font-size="17" font-weight="600" text-anchor="start">ビジネス環境</text>
+    <text x="316" y="167" fill="#61547e" font-size="18" font-weight="760" text-anchor="end">26%</text>
+    <text x="19" y="195" fill="#526057" font-size="14" font-weight="600" text-anchor="start">予測型 約40% ／ 他はアジャイル・混合型</text>
   </g>
 </svg>
