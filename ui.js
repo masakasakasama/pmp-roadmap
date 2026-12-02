@@ -50,6 +50,8 @@ const [state, label] = statusFromProgress(value);
 phase.dataset.state = state;
 let heading = phase.querySelector("h3");
 if (!heading) return;
+const title = heading.textContent.replace(/^\d+\.\s*/, "");
+if (heading.textContent !== title) heading.textContent = title;
 let head = heading.parentElement?.classList.contains("phase-head") ? heading.parentElement : null;
 if (!head) {
 head = document.createElement("div");
@@ -88,17 +90,10 @@ const gap = match ? Number(match[1]) : 0;
 week.dataset.gap = gap < 0 ? "behind" : gap > 0 ? "ahead" : "ontrack";
 });
 }
-function decorateSummaryTasks() {
-$$("#this-week .check").forEach((item, index) => {
-item.classList.add("summary-task");
-item.style.setProperty("--task-order", index + 1);
-});
-}
 function enhance() {
 decorateOverall();
 decoratePhases();
 decorateWeeks();
-decorateSummaryTasks();
 }
 const observer = new MutationObserver(scheduleEnhance);
 observer.observe(document.documentElement, { childList: true, subtree: true, characterData: true });
