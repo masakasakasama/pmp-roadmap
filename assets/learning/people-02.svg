@@ -1,4 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="219" viewBox="0 0 336 219" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#397c64"] { fill: #9ad2b4; }
+      [fill="#526057"] { fill: #becbc0; }
+      [fill="#61547e"] { fill: #d2c3ed; }
+      [fill="#e3eee4"] { fill: #304638; }
+      [fill="#edebf3"] { fill: #393347; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [fill="#fffef8"] { fill: #28382f; }
+      [stroke="#a7b7a9"] { stroke: #657c6d; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+    }
+  </style>
   <title id="title">対立を解くために聞くこと</title>
   <desc id="description">品質側の安全・試験条件と開発側の納期・評価工数を聞き、共通の判断基準を使って解決策に合意する。</desc>
   <rect x="0.5" y="0.5" width="335" height="218" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

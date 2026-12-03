@@ -1,4 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#245c49"] { fill: #acd9c1; }
+      [fill="#e6eee3"] { fill: #2d4236; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [fill="#fffef8"] { fill: #28382f; }
+      [stroke="#a7b7a9"] { stroke: #657c6d; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+      [stroke="#d9ded3"] { stroke: #405246; }
+    }
+  </style>
   <title id="title">資源の計画</title>
   <desc id="description">必要な能力と時期 → 供給・競合を把握 → 配置や順序を調整</desc>
   <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

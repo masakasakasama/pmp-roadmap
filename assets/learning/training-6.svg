@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="223" viewBox="0 0 336 223" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#397c64"] { fill: #9ad2b4; }
+      [fill="#526057"] { fill: #becbc0; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+    }
+  </style>
   <title id="title">35時間・総合復習</title>
   <desc id="description">累計 35 / 35 時間。3領域を振り返る → 迷った場面を説明 → 修了要件を満たす</desc>
   <rect x="0.5" y="0.5" width="335" height="222" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

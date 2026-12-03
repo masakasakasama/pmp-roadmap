@@ -1,4 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#61547e"] { fill: #d2c3ed; }
+      [fill="#edebf3"] { fill: #393347; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [fill="#fffef8"] { fill: #28382f; }
+      [stroke="#a7b7a9"] { stroke: #657c6d; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+      [stroke="#d9ded3"] { stroke: #405246; }
+    }
+  </style>
   <title id="title">組織変革の支援</title>
   <desc id="description">影響を受ける部署 → 障壁・文化を確認 → 定着と価値を測る</desc>
   <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

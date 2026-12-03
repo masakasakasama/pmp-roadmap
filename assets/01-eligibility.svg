@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#245c49"] { fill: #acd9c1; }
+      [fill="#e6eee3"] { fill: #2d4236; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [fill="#fffef8"] { fill: #28382f; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+      [stroke="#d9ded3"] { stroke: #405246; }
+    }
+  </style>
   <title id="title">学士ルートの受験資格</title>
   <desc id="description">学士号を確認 → 重複なしの経験、36か月 → 適格なPM研修、35時間</desc>
   <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

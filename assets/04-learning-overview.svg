@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="215" viewBox="0 0 336 215" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#245c49"] { fill: #acd9c1; }
+      [fill="#397c64"] { fill: #9ad2b4; }
+      [fill="#526057"] { fill: #becbc0; }
+      [fill="#61547e"] { fill: #d2c3ed; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+    }
+  </style>
   <title id="title">2026年版 ECO の配分</title>
   <desc id="description">人33%、プロセス41%、ビジネス環境26%。予測型は約40%。残りはアジャイル・ハイブリッド。</desc>
   <rect x="0.5" y="0.5" width="335" height="214" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

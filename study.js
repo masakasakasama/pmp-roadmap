@@ -5,6 +5,8 @@
   const archive = document.getElementById("archive");
   const studyRoom = document.getElementById("study-room");
   const studyLink = document.getElementById("open-study");
+  const themeToggle = document.querySelector(".app-header [data-theme-toggle]");
+  const mainTabs = document.querySelectorAll("[data-main-tab]");
   const taskById = new Map(tasks.map(task => [task.id, task]));
   const domainNames = { people: "人", process: "プロセス", business: "ビジネス環境" };
 
@@ -189,7 +191,9 @@
     const header = make("header", undefined, "reader-header");
     const heading = make("h1", title);
     heading.tabIndex = -1;
-    header.append(link("← " + parent, parentRoute, "reader-back"), heading);
+    const toolbar = make("div", undefined, "reader-toolbar");
+    toolbar.append(link("← " + parent, parentRoute, "reader-back"), themeToggle.cloneNode(true));
+    header.append(toolbar, heading);
     return header;
   }
 
@@ -216,18 +220,58 @@
       phase.append(rows);
       list.append(phase);
     }
-    const overview = disclosure("学習の全体図", "reader-overview");
-    overview.append(diagram("learning/overview"));
     const practice = make("div", undefined, "catalog-aside");
     practice.append(make("h2", "ケース演習"));
-    const shortcuts = make("div", undefined, "practice-links");
-    for (const [key, title] of Object.entries(domainNames)) {
-      shortcuts.append(link(`${title}・${studyContent.domains[key].length}問`, "#study/" + key + "/1"));
-    }
-    practice.append(shortcuts, overview);
+    practice.append(buildPracticeLinks(), link("学習の全体図を開く", "#study/overview", "catalog-overview-link"));
     columns.append(list, practice);
     catalog.append(columns);
     return catalog;
+  }
+
+  function buildPracticeLinks() {
+    const links = make("div", undefined, "practice-links");
+    for (const [key, title] of Object.entries(domainNames)) {
+      links.append(link(`${title}・${studyContent.domains[key].length}問`, "#study/" + key + "/1"));
+    }
+    return links;
+  }
+
+  function buildPractice() {
+    const page = make("div");
+    page.append(studyHeader("ケース演習", "ホーム", "#home"), buildPracticeLinks());
+    return page;
+  }
+
+  function buildGallery() {
+    const gallery = make("div", undefined, "diagram-gallery");
+    const overview = make("section", undefined, "gallery-overview");
+    overview.append(make("h2", "学習の全体図"), diagram("learning/overview"));
+    const byPhase = make("section", undefined, "gallery-phases");
+    byPhase.append(make("h2", "フェーズ別の図解"));
+    for (const [index, [title, phaseKey, items]] of phases.entries()) {
+      const section = disclosure(`${index + 1}. ${title}`, "gallery-group");
+      const figures = make("div", undefined, "gallery-figures");
+      figures.append(diagram(phaseKey));
+      for (const [key, , , , domainKey] of items) {
+        const topics = studyContent.domains[key];
+        if (!topics) {
+          figures.append(diagram("learning/" + key));
+          continue;
+        }
+        const domain = disclosure(domainNames[key] + "の図解", "gallery-group gallery-domain");
+        const domainFigures = make("div", undefined, "gallery-figures");
+        domainFigures.append(diagram(domainKey), diagram("learning/" + key));
+        topics.forEach((_, i) => {
+          domainFigures.append(diagram("learning/" + key + "-" + String(i + 1).padStart(2, "0")));
+        });
+        domain.append(domainFigures);
+        figures.append(domain);
+      }
+      section.append(figures);
+      byPhase.append(section);
+    }
+    gallery.append(studyHeader("図解", "ホーム", "#home"), overview, byPhase);
+    return gallery;
   }
 
   function buildReader(task, topicNumber) {
@@ -238,7 +282,7 @@
     navigation.setAttribute("aria-label", "前後の単元");
     if (topic) {
       const topics = studyContent.domains[task.id];
-      reader.append(studyHeader(topic.title, "教材の目次", "#study"));
+      reader.append(studyHeader(topic.title, "ケース演習", "#study/practice"));
       content.append(make("p", `${domainNames[task.id]} ／ ${topicNumber} / ${topics.length}問`, "reader-context"));
       const review = disclosure("復習用の図解と要点", "study-answer reader-review");
       review.append(diagram("learning/" + task.id + "-" + String(topicNumber).padStart(2, "0")), make("p", topic.rule));
@@ -267,6 +311,16 @@
   function showStudyRoute() {
     const [route, key, topic] = location.hash.slice(1).split("/");
     const active = route === "study";
+    let selected = "home";
+    if (active) {
+      if (key === "overview") selected = "overview";
+      else if (key === "practice" || studyContent.domains[key]?.[Number(topic) - 1]) selected = "practice";
+      else selected = "study";
+    }
+    for (const tab of mainTabs) {
+      if (tab.dataset.mainTab === selected) tab.setAttribute("aria-current", "page");
+      else tab.removeAttribute("aria-current");
+    }
     document.querySelector(".home-screen").hidden = active;
     document.querySelector(".detail-stack").hidden = active;
     const wasStudying = !studyRoom.hidden;
@@ -276,7 +330,12 @@
       return;
     }
     const task = taskById.get(key);
-    studyRoom.replaceChildren(task ? buildReader(task, Number(topic)) : buildCatalog());
+    let page;
+    if (key === "overview") page = buildGallery();
+    else if (key === "practice") page = buildPractice();
+    else if (task) page = buildReader(task, Number(topic));
+    else page = buildCatalog();
+    studyRoom.replaceChildren(page);
     updateStudyLinks();
     window.scrollTo(0, 0);
     studyRoom.querySelector("h1").focus({ preventScroll: true });

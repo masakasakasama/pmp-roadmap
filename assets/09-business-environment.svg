@@ -1,4 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="242" viewBox="0 0 336 242" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#61547e"] { fill: #d2c3ed; }
+      [fill="#edebf3"] { fill: #393347; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [fill="#fffef8"] { fill: #28382f; }
+      [stroke="#a7b7a9"] { stroke: #657c6d; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+      [stroke="#d9ded3"] { stroke: #405246; }
+    }
+  </style>
   <title id="title">Business 26%｜ビジネス環境</title>
   <desc id="description">決裁権限と法規を確認 → 変更・課題・リスクを管理 → 改善・組織変革を支援 → 外部環境と便益を追う</desc>
   <rect x="0.5" y="0.5" width="335" height="241" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

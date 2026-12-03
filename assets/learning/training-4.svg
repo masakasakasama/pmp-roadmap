@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="223" viewBox="0 0 336 223" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#397c64"] { fill: #9ad2b4; }
+      [fill="#526057"] { fill: #becbc0; }
+      [fill="#dbe5d8"] { fill: #354a3e; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+    }
+  </style>
   <title id="title">25時間・進捗測定</title>
   <desc id="description">累計 25 / 35 時間。計画値 PV → 出来高 EV → 実コスト AC と比較</desc>
   <rect x="0.5" y="0.5" width="335" height="222" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

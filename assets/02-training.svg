@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="194" viewBox="0 0 336 194" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#397c64"] { fill: #9ad2b4; }
+      [fill="#526057"] { fill: #becbc0; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+    }
+  </style>
   <title id="title">研修から修了証まで</title>
   <desc id="description">累計 35 / 35 時間。5時間を1区切りにする → 研修を修了し証明書を保存</desc>
   <rect x="0.5" y="0.5" width="335" height="193" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

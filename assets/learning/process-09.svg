@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="236" viewBox="0 0 336 236" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#245c49"] { fill: #acd9c1; }
+      [fill="#397c64"] { fill: #9ad2b4; }
+      [fill="#526057"] { fill: #becbc0; }
+      [fill="#e3eee4"] { fill: #304638; }
+      [fill="#e6eee3"] { fill: #2d4236; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [fill="#fffef8"] { fill: #28382f; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+    }
+  </style>
   <title id="title">計画に対する進捗を測る</title>
   <desc id="description">計画値 PV 100／出来高 EV 90。SPI = 90 ÷ 100 = 0.90。計画した量に対して出来高が少ない。</desc>
   <rect x="0.5" y="0.5" width="335" height="235" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>

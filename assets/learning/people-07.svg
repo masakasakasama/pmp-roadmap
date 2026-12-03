@@ -1,4 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#212820"] { fill: #edf2ec; }
+      [fill="#397c64"] { fill: #9ad2b4; }
+      [fill="#e3eee4"] { fill: #304638; }
+      [fill="#f0f2e9"] { fill: #222e27; }
+      [fill="#fffef8"] { fill: #28382f; }
+      [stroke="#a7b7a9"] { stroke: #657c6d; }
+      [stroke="#d5d8cc"] { stroke: #48584d; }
+      [stroke="#d9ded3"] { stroke: #405246; }
+    }
+  </style>
   <title id="title">知識移転</title>
   <desc id="description">属人化した知識を特定 → 実演して引き継ぐ → 相手の実行で確認</desc>
   <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
