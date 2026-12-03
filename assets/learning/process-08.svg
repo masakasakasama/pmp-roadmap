@@ -1,33 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="263" viewBox="0 0 336 263" role="img" aria-labelledby="title description">
+  <title id="title">日程を決めるのは最長経路</title>
+  <desc id="description">AからBまたはCへ分かれ、Dで合流する日程網の例。Aは2日、Bは5日、Cは3日、Dは2日。実線のA→B→Dは9日で、点線のA→C→Dは7日。差は2日。</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#245c49"] { fill: #acd9c1; }
-      [fill="#e6eee3"] { fill: #2d4236; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">スケジュール</title>
-  <desc id="description">作業と依存を並べる → 余裕と経路を分析 → 影響を管理</desc>
-  <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">スケジュール</text>
-    <path d="M32 70 L32 160" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#e6eee3"/>
-    <text x="32" y="75" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">作業と依存を並べる</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#e6eee3"/>
-    <text x="32" y="120" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">余裕と経路を分析</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#e6eee3"/>
-    <text x="32" y="165" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">影響を管理</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="262" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">日程を決めるのは最長経路</text>
+  <circle cx="48" cy="120" r="19" fill="var(--green-soft)"/>
+  <text x="48" y="125" fill="var(--green)" font-size="14" text-anchor="middle" font-weight="770">A</text>
+  <text x="48" y="159" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">2日</text>
+  <circle cx="164" cy="81" r="19" fill="var(--green-soft)"/>
+  <text x="164" y="86" fill="var(--green)" font-size="14" text-anchor="middle" font-weight="770">B</text>
+  <text x="164" y="120" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">5日</text>
+  <circle cx="164" cy="158" r="19" fill="var(--purple-soft)"/>
+  <text x="164" y="163" fill="var(--purple)" font-size="14" text-anchor="middle" font-weight="770">C</text>
+  <text x="164" y="197" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">3日</text>
+  <circle cx="286" cy="120" r="19" fill="var(--green-soft)"/>
+  <text x="286" y="125" fill="var(--green)" font-size="14" text-anchor="middle" font-weight="770">D</text>
+  <text x="286" y="159" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">2日</text>
+  <path d="M67 114 142 87" fill="none" stroke="var(--green)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M184 87 263 113" fill="none" stroke="var(--green)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M67 126 142 152" fill="none" stroke="var(--purple)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="4 4"/>
+  <path d="M184 152 263 127" fill="none" stroke="var(--purple)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="4 4"/>
+  <text x="20" y="219" fill="var(--green)" font-size="14" text-anchor="start" font-weight="740">実線：A → B → D で9日</text>
+  <text x="20" y="244" fill="var(--muted)" font-size="13" text-anchor="start" font-weight="640">点線：A → C → D で7日。差は2日</text>
 </svg>

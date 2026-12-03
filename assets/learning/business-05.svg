@@ -1,33 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="267" viewBox="0 0 336 267" role="img" aria-labelledby="title description">
+  <title id="title">確率と影響でリスクを並べる</title>
+  <desc id="description">影響を縦、発生確率を横に置く。左上から時計回りに影響を軽減、優先して対応、頻度を下げる、監視を継続。例：代替評価機の確保は影響の軽減</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#61547e"] { fill: #d2c3ed; }
-      [fill="#edebf3"] { fill: #393347; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">リスク管理</title>
-  <desc id="description">不確実な事象を特定 → 確率と影響 → 対策・担当・トリガー</desc>
-  <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">リスク管理</text>
-    <path d="M32 70 L32 160" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#edebf3"/>
-    <text x="32" y="75" fill="#61547e" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">不確実な事象を特定</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#edebf3"/>
-    <text x="32" y="120" fill="#61547e" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">確率と影響</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#edebf3"/>
-    <text x="32" y="165" fill="#61547e" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">対策・担当・トリガー</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="266" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">確率と影響でリスクを並べる</text>
+  <rect x="61" y="62" width="118" height="62" rx="5" fill="var(--amber-soft)" stroke="var(--line)"/>
+  <text x="120" y="97" fill="var(--amber)" font-size="13" text-anchor="middle" font-weight="700">影響を軽減</text>
+  <rect x="184" y="62" width="118" height="62" rx="5" fill="var(--red-soft)" stroke="var(--line)"/>
+  <text x="243" y="97" fill="var(--red)" font-size="13" text-anchor="middle" font-weight="700">優先して対応</text>
+  <rect x="61" y="130" width="118" height="62" rx="5" fill="var(--green-soft)" stroke="var(--line)"/>
+  <text x="120" y="165" fill="var(--green)" font-size="13" text-anchor="middle" font-weight="700">監視を継続</text>
+  <rect x="184" y="130" width="118" height="62" rx="5" fill="var(--blue-soft)" stroke="var(--line)"/>
+  <text x="243" y="165" fill="var(--blue)" font-size="13" text-anchor="middle" font-weight="700">頻度を下げる</text>
+  <path d="M55 199 V57" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M55 199 H307" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="44" y="69" fill="var(--muted)" font-size="13" text-anchor="end" font-weight="640">高</text>
+  <text x="44" y="191" fill="var(--muted)" font-size="13" text-anchor="end" font-weight="640">低</text>
+  <text x="65" y="220" fill="var(--muted)" font-size="13" text-anchor="start" font-weight="640">低</text>
+  <text x="302" y="220" fill="var(--muted)" font-size="13" text-anchor="end" font-weight="640">高</text>
+  <text x="184" y="220" fill="var(--muted)" font-size="13" text-anchor="middle" font-weight="640">発生確率</text>
+  <text x="20" y="51" fill="var(--muted)" font-size="12" text-anchor="start" font-weight="640">影響</text>
+  <text x="168" y="247" fill="var(--green)" font-size="13" text-anchor="middle" font-weight="640">例：代替評価機の確保は影響の軽減</text>
 </svg>

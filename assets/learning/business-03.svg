@@ -1,32 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="219" viewBox="0 0 336 219" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="289" viewBox="0 0 336 289" role="img" aria-labelledby="title description">
+  <title id="title">変更が越える境界</title>
+  <desc id="description">UIの変更案が出た。判断：契約・基準線に影響？。はい → 影響評価と正式承認。いいえ → バックログで調整</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#397c64"] { fill: #9ad2b4; }
-      [fill="#526057"] { fill: #becbc0; }
-      [fill="#61547e"] { fill: #d2c3ed; }
-      [fill="#e3eee4"] { fill: #304638; }
-      [fill="#edebf3"] { fill: #393347; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">変更の承認先を決める</title>
-  <desc id="description">反復内の変更はバックログで調整し、契約や基準線に影響する変更は影響評価のうえ正式な承認を受ける。</desc>
-  <rect x="0.5" y="0.5" width="335" height="218" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">変更の承認先を決める</text>
-    <rect x="19" y="56" width="144" height="66" rx="8" fill="#e3eee4" stroke="none"/>
-    <text x="91" y="84" fill="#397c64" font-size="16" font-weight="750" text-anchor="middle">反復内の変更</text>
-    <text x="91" y="107" fill="#526057" font-size="14" font-weight="600" text-anchor="middle">バックログで調整</text>
-    <path d="M91 122 L168 154" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="173" y="56" width="144" height="66" rx="8" fill="#edebf3" stroke="none"/>
-    <text x="245" y="84" fill="#61547e" font-size="16" font-weight="750" text-anchor="middle">契約・基準線</text>
-    <text x="245" y="107" fill="#526057" font-size="14" font-weight="600" text-anchor="middle">影響評価と正式承認</text>
-    <path d="M245 122 L168 154" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="19" y="155" width="298" height="42" rx="7" fill="#fffef8" stroke="#d5d8cc"/>
-    <text x="168" y="182" fill="#212820" font-size="16" font-weight="740" text-anchor="middle">判断できる範囲を先に確認</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="288" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">変更が越える境界</text>
+  <circle cx="168" cy="78" r="20" fill="var(--blue-soft)"/><g transform="translate(156.0 66.0) scale(1.0)"><path d="m4 20 1-5L16 4l4 4L9 19l-5 1Zm9-13 4 4" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="168" y="113" fill="var(--ink)" font-size="14" text-anchor="middle" font-weight="640">UIの変更案が出た</text>
+  <path d="M168 122 V135" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M168 136 272 167 168 198 64 167Z" fill="var(--amber-soft)" stroke="var(--line)"/>
+  <text x="168" y="171" fill="var(--amber)" font-size="13" text-anchor="middle" font-weight="720">契約・基準線に影響？</text>
+  <path d="M109 182 Q75 197 75 216" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M227 182 Q261 197 261 216" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="58" y="202" fill="var(--green)" font-size="12" text-anchor="middle" font-weight="640">はい</text>
+  <text x="280" y="202" fill="var(--purple)" font-size="12" text-anchor="middle" font-weight="640">いいえ</text>
+  <circle cx="75" cy="236" r="17" fill="var(--green-soft)"/><g transform="translate(65.5 226.5) scale(0.7916666666666666)"><path d="M15 3H5v18h14V7l-4-4Zm0 0v5h4M8 11h7m-7 4h8m-8 3h4" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="261" cy="236" r="17" fill="var(--purple-soft)"/><g transform="translate(251.5 226.5) scale(0.7916666666666666)"><path d="M20 9a8 8 0 0 0-14-3L3 9m0-5v5h5m-4 6a8 8 0 0 0 14 3l3-3m0 5v-5h-5" fill="none" stroke="var(--purple)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="75" y="270" fill="var(--green)" font-size="13" text-anchor="middle" font-weight="640">影響評価と正式承認</text>
+  <text x="261" y="270" fill="var(--purple)" font-size="13" text-anchor="middle" font-weight="640">バックログで調整</text>
 </svg>

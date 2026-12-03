@@ -1,37 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="242" viewBox="0 0 336 242" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="267" viewBox="0 0 336 267" role="img" aria-labelledby="title description">
+  <title id="title">人の領域で見る3つの関係</title>
+  <desc id="description">関係者（期待と対立）、チーム（判断と支援）、伝達（情報と知識） → 共通の目標でつなぐ。会話と合意の根拠を確認</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#397c64"] { fill: #9ad2b4; }
-      [fill="#e3eee4"] { fill: #304638; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">People 33%｜人の領域</title>
-  <desc id="description">目的と成功条件を共有 → 関係者の期待・対立を扱う → チームを支援し知識を渡す → 伝達が届いたか確かめる</desc>
-  <rect x="0.5" y="0.5" width="335" height="241" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">People 33%｜人の領域</text>
-    <path d="M32 70 L32 205" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#e3eee4"/>
-    <text x="32" y="75" fill="#397c64" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">目的と成功条件を共有</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#e3eee4"/>
-    <text x="32" y="120" fill="#397c64" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">関係者の期待・対立を扱う</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#e3eee4"/>
-    <text x="32" y="165" fill="#397c64" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">チームを支援し知識を渡す</text>
-    <rect x="53" y="188" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="205" r="13" fill="#e3eee4"/>
-    <text x="32" y="210" fill="#397c64" font-size="13" font-weight="760" text-anchor="middle">4</text>
-    <text x="64" y="211" fill="#212820" font-size="16" font-weight="600" text-anchor="start">伝達が届いたか確かめる</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="266" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">人の領域で見る3つの関係</text>
+  <path d="M71 115 V126 Q71 143 168 155 V166" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="71" cy="80" r="19" fill="var(--blue-soft)"/><g transform="translate(61.5 70.5) scale(0.7916666666666666)"><path d="M13 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM3 20v-2a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v2M16 5a3 3 0 0 1 0 6m3 2a5 5 0 0 1 3 5v2" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="71" y="112" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">関係者</text>
+  <text x="71" y="53" fill="var(--blue)" font-size="12" text-anchor="middle" font-weight="680">期待と対立</text>
+  <path d="M168 115 V126 Q168 143 168 155 V166" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="168" cy="80" r="19" fill="var(--purple-soft)"/><g transform="translate(158.5 70.5) scale(0.7916666666666666)"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-2a8 8 0 0 1 16 0v2" fill="none" stroke="var(--purple)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="168" y="112" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">チーム</text>
+  <text x="168" y="53" fill="var(--purple)" font-size="12" text-anchor="middle" font-weight="680">判断と支援</text>
+  <path d="M265 115 V126 Q265 143 168 155 V166" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="265" cy="80" r="19" fill="var(--amber-soft)"/><g transform="translate(255.5 70.5) scale(0.7916666666666666)"><path d="M3 4h18v12H10l-5 4v-4H3V4Zm4 5h10M7 12h7" fill="none" stroke="var(--amber)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="265" y="112" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">伝達</text>
+  <text x="265" y="53" fill="var(--amber)" font-size="12" text-anchor="middle" font-weight="680">情報と知識</text>
+  <circle cx="168" cy="188" r="20" fill="var(--green-soft)"/><g transform="translate(156.0 176.0) scale(1.0)"><path d="M22 12a10 10 0 1 1-10-10m6 10a6 6 0 1 1-6-6m-2 8 9-9m0 0V2m0 3h3" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="168" y="226" fill="var(--green)" font-size="16" text-anchor="middle" font-weight="750">共通の目標でつなぐ</text>
+  <text x="168" y="249" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">会話と合意の根拠を確認</text>
 </svg>

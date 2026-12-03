@@ -1,33 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="207" viewBox="0 0 336 207" role="img" aria-labelledby="title description">
+  <title id="title">リスクから課題に変わる</title>
+  <desc id="description">未発生、納品が遅れる恐れ ／ 発生済み、納品期限を過ぎた。発生したら課題を記録し、対策を確認</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#61547e"] { fill: #d2c3ed; }
-      [fill="#edebf3"] { fill: #393347; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">障害と課題</title>
-  <desc id="description">発生事実を記録 → 影響で優先づけ → 対応・追跡</desc>
-  <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">障害と課題</text>
-    <path d="M32 70 L32 160" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#edebf3"/>
-    <text x="32" y="75" fill="#61547e" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">発生事実を記録</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#edebf3"/>
-    <text x="32" y="120" fill="#61547e" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">影響で優先づけ</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#edebf3"/>
-    <text x="32" y="165" fill="#61547e" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">対応・追跡</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="206" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">リスクから課題に変わる</text>
+  <path d="M168 58 V156" fill="none" stroke="var(--line)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="168" y="109" fill="var(--muted)" font-size="18" text-anchor="middle" font-weight="640">→</text>
+  <circle cx="89" cy="87" r="23" fill="var(--blue-soft)"/><g transform="translate(77.0 75.0) scale(1.0)"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6Zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="89" y="129" fill="var(--blue)" font-size="15" text-anchor="middle" font-weight="750">未発生</text>
+  <text x="89" y="152" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">納品が遅れる恐れ</text>
+  <circle cx="247" cy="87" r="23" fill="var(--purple-soft)"/><g transform="translate(235.0 75.0) scale(1.0)"><path d="M12 3 2 21h20L12 3Zm0 6v5m0 3h0" fill="none" stroke="var(--purple)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="247" y="129" fill="var(--purple)" font-size="15" text-anchor="middle" font-weight="750">発生済み</text>
+  <text x="247" y="152" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">納品期限を過ぎた</text>
+  <text x="168" y="190" fill="var(--green)" font-size="14" text-anchor="middle" font-weight="720">発生したら課題を記録し、対策を確認</text>
 </svg>

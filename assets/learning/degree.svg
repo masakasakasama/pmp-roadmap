@@ -1,33 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="260" viewBox="0 0 336 260" role="img" aria-labelledby="title description">
+  <title id="title">学位証明書の確認箇所</title>
+  <desc id="description">学位証明書を描いた図。学校名、授与された学位、授与日をそれぞれ申請の表記と照合する。</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#245c49"] { fill: #acd9c1; }
-      [fill="#e6eee3"] { fill: #2d4236; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">学士号の証明</title>
-  <desc id="description">卒業した学校を確認 → 学位・授与日を照合 → 証明書控えを保存</desc>
-  <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">学士号の証明</text>
-    <path d="M32 70 L32 160" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#e6eee3"/>
-    <text x="32" y="75" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">卒業した学校を確認</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#e6eee3"/>
-    <text x="32" y="120" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">学位・授与日を照合</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#e6eee3"/>
-    <text x="32" y="165" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">証明書控えを保存</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="259" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">学位証明書の確認箇所</text>
+  <rect x="33" y="66" width="147" height="141" rx="8" fill="var(--white)" stroke="var(--line)"/>
+  <g transform="translate(92.0 79.0) scale(1.0833333333333333)"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11v5c3 3 9 3 12 0v-5M22 9v6" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="105" y="124" fill="var(--ink)" font-size="17" text-anchor="middle" font-weight="760">学位証明書</text>
+  <rect x="48" y="135" width="116" height="19" rx="3" fill="var(--blue-soft)"/>
+  <rect x="48" y="158" width="116" height="19" rx="3" fill="var(--green-soft)"/>
+  <rect x="48" y="181" width="116" height="17" rx="3" fill="var(--purple-soft)"/>
+  <text x="57" y="149" fill="var(--ink)" font-size="12" text-anchor="start" font-weight="640">学校名</text>
+  <text x="57" y="172" fill="var(--ink)" font-size="12" text-anchor="start" font-weight="640">授与された学位</text>
+  <text x="57" y="194" fill="var(--ink)" font-size="12" text-anchor="start" font-weight="640">授与日</text>
+  <path d="M164 145 H191 L211 121 H227" fill="none" stroke="var(--link)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 167 H227" fill="none" stroke="var(--link)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 190 H191 L211 207 H227" fill="none" stroke="var(--link)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="232" y="126" fill="var(--blue)" font-size="13" text-anchor="start" font-weight="640">学校を照合</text>
+  <text x="232" y="172" fill="var(--green)" font-size="13" text-anchor="start" font-weight="640">学士を確認</text>
+  <text x="232" y="212" fill="var(--purple)" font-size="13" text-anchor="start" font-weight="640">日付を照合</text>
+  <text x="168" y="241" fill="var(--muted)" font-size="13" text-anchor="middle" font-weight="640">申請欄と同じ表記かを比べる</text>
 </svg>

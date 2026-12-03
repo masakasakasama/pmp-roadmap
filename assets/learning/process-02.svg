@@ -1,33 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="197" viewBox="0 0 336 197" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="289" viewBox="0 0 336 289" role="img" aria-labelledby="title description">
+  <title id="title">範囲を照合してから動く</title>
+  <desc id="description">合意済みの範囲を照合。判断：合意したスコープ内？。はい → 受入条件を確認。いいえ → 変更として評価</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#245c49"] { fill: #acd9c1; }
-      [fill="#e6eee3"] { fill: #2d4236; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">スコープ管理</title>
-  <desc id="description">要求と受入を確認 → 成果物を分解 → 範囲を合意する</desc>
-  <rect x="0.5" y="0.5" width="335" height="196" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">スコープ管理</text>
-    <path d="M32 70 L32 160" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#e6eee3"/>
-    <text x="32" y="75" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">要求と受入を確認</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#e6eee3"/>
-    <text x="32" y="120" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">成果物を分解</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#e6eee3"/>
-    <text x="32" y="165" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">範囲を合意する</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="288" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">範囲を照合してから動く</text>
+  <circle cx="168" cy="78" r="20" fill="var(--blue-soft)"/><g transform="translate(156.0 66.0) scale(1.0)"><path d="M15 3H5v18h14V7l-4-4Zm0 0v5h4M8 11h7m-7 4h8m-8 3h4" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="168" y="113" fill="var(--ink)" font-size="14" text-anchor="middle" font-weight="640">合意済みの範囲を照合</text>
+  <path d="M168 122 V135" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M168 136 272 167 168 198 64 167Z" fill="var(--amber-soft)" stroke="var(--line)"/>
+  <text x="168" y="171" fill="var(--amber)" font-size="13" text-anchor="middle" font-weight="720">合意したスコープ内？</text>
+  <path d="M109 182 Q75 197 75 216" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M227 182 Q261 197 261 216" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="58" y="202" fill="var(--green)" font-size="12" text-anchor="middle" font-weight="640">はい</text>
+  <text x="280" y="202" fill="var(--purple)" font-size="12" text-anchor="middle" font-weight="640">いいえ</text>
+  <circle cx="75" cy="236" r="17" fill="var(--green-soft)"/><g transform="translate(65.5 226.5) scale(0.7916666666666666)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="261" cy="236" r="17" fill="var(--purple-soft)"/><g transform="translate(251.5 226.5) scale(0.7916666666666666)"><path d="M4 6h6m0 0v12m0-6h10m-10-6h10m-10 12h10" fill="none" stroke="var(--purple)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="75" y="270" fill="var(--green)" font-size="13" text-anchor="middle" font-weight="640">受入条件を確認</text>
+  <text x="261" y="270" fill="var(--purple)" font-size="13" text-anchor="middle" font-weight="640">変更として評価</text>
 </svg>

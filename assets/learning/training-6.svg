@@ -1,38 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="223" viewBox="0 0 336 223" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="219" viewBox="0 0 336 219" role="img" aria-labelledby="title description">
+  <title id="title">研修：累計35時間</title>
+  <desc id="description">35時間を5時間×7区間で示す。35時間まで着色。3領域のケースを説明。修了条件と評価結果を確認</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#397c64"] { fill: #9ad2b4; }
-      [fill="#526057"] { fill: #becbc0; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">35時間・総合復習</title>
-  <desc id="description">累計 35 / 35 時間。3領域を振り返る → 迷った場面を説明 → 修了要件を満たす</desc>
-  <rect x="0.5" y="0.5" width="335" height="222" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">35時間・総合復習</text>
-    <text x="19" y="63" fill="#397c64" font-size="17" font-weight="740" text-anchor="start">35 / 35 時間</text>
-    <rect x="19" y="77" width="39" height="13" rx="3" fill="#397c64" stroke="none"/>
-    <text x="38.5" y="111" fill="#526057" font-size="13" font-weight="640" text-anchor="middle">5</text>
-    <rect x="62" y="77" width="39" height="13" rx="3" fill="#397c64" stroke="none"/>
-    <text x="81.5" y="111" fill="#526057" font-size="13" font-weight="640" text-anchor="middle">10</text>
-    <rect x="105" y="77" width="39" height="13" rx="3" fill="#397c64" stroke="none"/>
-    <text x="124.5" y="111" fill="#526057" font-size="13" font-weight="640" text-anchor="middle">15</text>
-    <rect x="148" y="77" width="39" height="13" rx="3" fill="#397c64" stroke="none"/>
-    <text x="167.5" y="111" fill="#526057" font-size="13" font-weight="640" text-anchor="middle">20</text>
-    <rect x="191" y="77" width="39" height="13" rx="3" fill="#397c64" stroke="none"/>
-    <text x="210.5" y="111" fill="#526057" font-size="13" font-weight="640" text-anchor="middle">25</text>
-    <rect x="234" y="77" width="39" height="13" rx="3" fill="#397c64" stroke="none"/>
-    <text x="253.5" y="111" fill="#526057" font-size="13" font-weight="640" text-anchor="middle">30</text>
-    <rect x="277" y="77" width="39" height="13" rx="3" fill="#397c64" stroke="none"/>
-    <text x="296.5" y="111" fill="#526057" font-size="13" font-weight="640" text-anchor="middle">35</text>
-    <circle cx="26" cy="136" r="4" fill="#397c64"/>
-    <text x="40" y="140" fill="#212820" font-size="15" font-weight="600" text-anchor="start">3領域を振り返る</text>
-    <circle cx="26" cy="165" r="4" fill="#397c64"/>
-    <text x="40" y="169" fill="#212820" font-size="15" font-weight="600" text-anchor="start">迷った場面を説明</text>
-    <circle cx="26" cy="194" r="4" fill="#397c64"/>
-    <text x="40" y="198" fill="#212820" font-size="15" font-weight="600" text-anchor="start">修了要件を満たす</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="218" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">研修：累計35時間</text>
+  <text x="21" y="77" fill="var(--green)" font-size="36" text-anchor="start" font-weight="780">35</text>
+  <text x="92" y="75" fill="var(--muted)" font-size="18" text-anchor="start" font-weight="640">/ 35 時間</text>
+  <rect x="21" y="93" width="37" height="21" rx="4" fill="var(--green)" stroke="var(--line)"/>
+  <g transform="translate(32.0 95.5) scale(0.625)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="39.5" y="135" fill="var(--muted)" font-size="11" text-anchor="middle" font-weight="640">5</text>
+  <rect x="63" y="93" width="37" height="21" rx="4" fill="var(--green)" stroke="var(--line)"/>
+  <g transform="translate(74.0 95.5) scale(0.625)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="81.5" y="135" fill="var(--muted)" font-size="11" text-anchor="middle" font-weight="640">10</text>
+  <rect x="105" y="93" width="37" height="21" rx="4" fill="var(--green)" stroke="var(--line)"/>
+  <g transform="translate(116.0 95.5) scale(0.625)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="123.5" y="135" fill="var(--muted)" font-size="11" text-anchor="middle" font-weight="640">15</text>
+  <rect x="147" y="93" width="37" height="21" rx="4" fill="var(--green)" stroke="var(--line)"/>
+  <g transform="translate(158.0 95.5) scale(0.625)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="165.5" y="135" fill="var(--muted)" font-size="11" text-anchor="middle" font-weight="640">20</text>
+  <rect x="189" y="93" width="37" height="21" rx="4" fill="var(--green)" stroke="var(--line)"/>
+  <g transform="translate(200.0 95.5) scale(0.625)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="207.5" y="135" fill="var(--muted)" font-size="11" text-anchor="middle" font-weight="640">25</text>
+  <rect x="231" y="93" width="37" height="21" rx="4" fill="var(--green)" stroke="var(--line)"/>
+  <g transform="translate(242.0 95.5) scale(0.625)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="249.5" y="135" fill="var(--muted)" font-size="11" text-anchor="middle" font-weight="640">30</text>
+  <rect x="273" y="93" width="37" height="21" rx="4" fill="var(--green)" stroke="var(--line)"/>
+  <g transform="translate(284.0 95.5) scale(0.625)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="291.5" y="135" fill="var(--muted)" font-size="11" text-anchor="middle" font-weight="640">35</text>
+  <path d="M21 147 H315" fill="none" stroke="var(--line)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(22.5 158.5) scale(0.7083333333333334)"><path d="M12 4v4m0 8v4m-7-8h14M9 2h6v4H9zm0 16h6v4H9zM2 9h6v6H2zm14 0h6v6h-6z" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="51" y="171" fill="var(--ink)" font-size="14" text-anchor="start" font-weight="640">3領域のケースを説明</text>
+  <g transform="translate(22.5 187.5) scale(0.7083333333333334)"><path d="M8 14l-2 7 6-2 6 2-2-7M18 9A6 6 0 1 1 6 9a6 6 0 0 1 12 0Zm-9 0 2 2 4-4" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="51" y="200" fill="var(--ink)" font-size="14" text-anchor="start" font-weight="640">修了条件と評価結果を確認</text>
 </svg>

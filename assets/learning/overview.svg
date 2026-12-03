@@ -1,51 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="332" viewBox="0 0 336 332" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="301" viewBox="0 0 336 301" role="img" aria-labelledby="title description">
+  <title id="title">受験までのロードマップ</title>
+  <desc id="description">学習計画の98時間を順に配分する。資格3時間、研修35時間、申請8時間、3領域の学習30時間、模試と復習18時間、受験準備4時間。</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#245c49"] { fill: #acd9c1; }
-      [fill="#e6eee3"] { fill: #2d4236; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">受験までの全体像</title>
-  <desc id="description">資格を確認、3時間 → 研修を修了、35時間 → 受験を申請、8時間 → 3領域を学ぶ、30時間 → 模試で弱点を補強、18時間 → 受験を準備、4時間</desc>
-  <rect x="0.5" y="0.5" width="335" height="331" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">受験までの全体像</text>
-    <path d="M32 70 L32 295" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#e6eee3"/>
-    <text x="32" y="75" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">資格を確認</text>
-    <text x="305" y="75" fill="#245c49" font-size="13" font-weight="720" text-anchor="end">3時間</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#e6eee3"/>
-    <text x="32" y="120" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">研修を修了</text>
-    <text x="305" y="120" fill="#245c49" font-size="13" font-weight="720" text-anchor="end">35時間</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#e6eee3"/>
-    <text x="32" y="165" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">受験を申請</text>
-    <text x="305" y="165" fill="#245c49" font-size="13" font-weight="720" text-anchor="end">8時間</text>
-    <rect x="53" y="188" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="205" r="13" fill="#e6eee3"/>
-    <text x="32" y="210" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">4</text>
-    <text x="64" y="211" fill="#212820" font-size="16" font-weight="600" text-anchor="start">3領域を学ぶ</text>
-    <text x="305" y="210" fill="#245c49" font-size="13" font-weight="720" text-anchor="end">30時間</text>
-    <rect x="53" y="233" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="250" r="13" fill="#e6eee3"/>
-    <text x="32" y="255" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">5</text>
-    <text x="64" y="256" fill="#212820" font-size="16" font-weight="600" text-anchor="start">模試で弱点を補強</text>
-    <text x="305" y="255" fill="#245c49" font-size="13" font-weight="720" text-anchor="end">18時間</text>
-    <rect x="53" y="278" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="295" r="13" fill="#e6eee3"/>
-    <text x="32" y="300" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">6</text>
-    <text x="64" y="301" fill="#212820" font-size="16" font-weight="600" text-anchor="start">受験を準備</text>
-    <text x="305" y="300" fill="#245c49" font-size="13" font-weight="720" text-anchor="end">4時間</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="300" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">受験までのロードマップ</text>
+  <text x="20" y="61" fill="var(--muted)" font-size="13" text-anchor="start" font-weight="640">計画上の学習時間 98時間</text>
+  <path d="M85 115 H142" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M191 115 H248" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M297 115 Q320 115 320 133 V203 Q320 221 299 221" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M251 221 H194" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M145 221 H88" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="62" cy="115" r="22" fill="var(--blue-soft)"/><g transform="translate(50.0 103.0) scale(1.0)"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11v5c3 3 9 3 12 0v-5M22 9v6" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="62" y="156" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">資格確認</text>
+  <text x="62" y="175" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">3時間</text>
+  <circle cx="168" cy="115" r="22" fill="var(--green-soft)"/><g transform="translate(156.0 103.0) scale(1.0)"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14M6 9l3 1m6 0 3-1" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="168" y="156" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">研修修了</text>
+  <text x="168" y="175" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">35時間</text>
+  <circle cx="274" cy="115" r="22" fill="var(--purple-soft)"/><g transform="translate(262.0 103.0) scale(1.0)"><path d="M15 3H5v18h14V7l-4-4Zm0 0v5h4M8 11h7m-7 4h8m-8 3h4" fill="none" stroke="var(--purple)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="274" y="156" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">受験申請</text>
+  <text x="274" y="175" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">8時間</text>
+  <circle cx="274" cy="221" r="22" fill="var(--blue-soft)"/><g transform="translate(262.0 209.0) scale(1.0)"><path d="M12 4v4m0 8v4m-7-8h14M9 2h6v4H9zm0 16h6v4H9zM2 9h6v6H2zm14 0h6v6h-6z" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="274" y="262" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">3領域の学習</text>
+  <text x="274" y="281" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">30時間</text>
+  <circle cx="168" cy="221" r="22" fill="var(--amber-soft)"/><g transform="translate(156.0 209.0) scale(1.0)"><path d="M4 4v16h16M8 16v-3m4 3V9m4 7V6m4 10v-6" fill="none" stroke="var(--amber)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="168" y="262" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">模試・復習</text>
+  <text x="168" y="281" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">18時間</text>
+  <circle cx="62" cy="221" r="22" fill="var(--green-soft)"/><g transform="translate(50.0 209.0) scale(1.0)"><path d="M5 22V3m0 1c6-5 8 4 15 0v10c-7 4-9-5-15 0" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="62" y="262" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">受験準備</text>
+  <text x="62" y="281" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">4時間</text>
 </svg>

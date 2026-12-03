@@ -1,32 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="236" viewBox="0 0 336 236" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="202" viewBox="0 0 336 202" role="img" aria-labelledby="title description">
+  <title id="title">費用効率を目で比べる</title>
+  <desc id="description">出来高 EV 80。実コスト AC 100。CPI = 80 ÷ 100 = 0.80。1未満。出来高に対して支出が大きい</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#245c49"] { fill: #acd9c1; }
-      [fill="#397c64"] { fill: #9ad2b4; }
-      [fill="#526057"] { fill: #becbc0; }
-      [fill="#e3eee4"] { fill: #304638; }
-      [fill="#e6eee3"] { fill: #2d4236; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">出来高と実コストを比較</title>
-  <desc id="description">出来高 EV 80／実コスト AC 100。CPI = 80 ÷ 100 = 0.80。費用に対して出来高が少ない。</desc>
-  <rect x="0.5" y="0.5" width="335" height="235" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">出来高と実コストを比較</text>
-    <text x="20" y="70" fill="#212820" font-size="16" font-weight="600" text-anchor="start">出来高 EV</text>
-    <text x="316" y="70" fill="#397c64" font-size="16" font-weight="750" text-anchor="end">80</text>
-    <rect x="20" y="79" width="296" height="11" rx="4" fill="#e3eee4" stroke="none"/>
-    <rect x="20" y="79" width="236.8" height="11" rx="4" fill="#397c64" stroke="none"/>
-    <text x="20" y="116" fill="#212820" font-size="16" font-weight="600" text-anchor="start">実コスト AC</text>
-    <text x="316" y="116" fill="#245c49" font-size="16" font-weight="750" text-anchor="end">100</text>
-    <rect x="20" y="125" width="296" height="11" rx="4" fill="#e6eee3" stroke="none"/>
-    <rect x="20" y="125" width="296.0" height="11" rx="4" fill="#245c49" stroke="none"/>
-    <rect x="19" y="160" width="298" height="62" rx="7" fill="#fffef8" stroke="#d5d8cc"/>
-    <text x="30" y="182" fill="#212820" font-size="18" font-weight="760" text-anchor="start">CPI = 80 ÷ 100 = 0.80</text>
-    <text x="30" y="206" fill="#526057" font-size="15" font-weight="600" text-anchor="start">費用に対して出来高が少ない</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="201" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">費用効率を目で比べる</text>
+  <text x="21" y="66" fill="var(--ink)" font-size="14" text-anchor="start" font-weight="640">出来高 EV</text>
+  <text x="315" y="66" fill="var(--green)" font-size="15" text-anchor="end" font-weight="740">80</text>
+  <rect x="21" y="75" width="294" height="9" rx="4" fill="var(--white)" stroke="var(--line)"/>
+  <rect x="21" y="75" width="235.2" height="9" rx="4" fill="var(--green)"/>
+  <text x="21" y="108" fill="var(--ink)" font-size="14" text-anchor="start" font-weight="640">実コスト AC</text>
+  <text x="315" y="108" fill="var(--blue)" font-size="15" text-anchor="end" font-weight="740">100</text>
+  <rect x="21" y="117" width="294" height="9" rx="4" fill="var(--white)" stroke="var(--line)"/>
+  <rect x="21" y="117" width="294.0" height="9" rx="4" fill="var(--blue)"/>
+  <text x="21" y="161" fill="var(--green)" font-size="17" text-anchor="start" font-weight="750">CPI = 80 ÷ 100 = 0.80</text>
+  <text x="21" y="184" fill="var(--muted)" font-size="13" text-anchor="start" font-weight="640">1未満。出来高に対して支出が大きい</text>
 </svg>

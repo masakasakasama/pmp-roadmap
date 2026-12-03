@@ -1,32 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="219" viewBox="0 0 336 219" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="267" viewBox="0 0 336 267" role="img" aria-labelledby="title description">
+  <title id="title">混合型の計画を組み立てる</title>
+  <desc id="description">認証ゲート（固定の要件）、HMI改善（反復と検証） → 依存と判断範囲を統合。両者の接点を一つの計画で管理</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#397c64"] { fill: #9ad2b4; }
-      [fill="#526057"] { fill: #becbc0; }
-      [fill="#61547e"] { fill: #d2c3ed; }
-      [fill="#e3eee4"] { fill: #304638; }
-      [fill="#edebf3"] { fill: #393347; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">ハイブリッドの組み立て</title>
-  <desc id="description">法規の認証は固定の条件と承認で管理する。HMIの画面改善は反復とフィードバックで進め、依存関係と判断範囲を統合する。</desc>
-  <rect x="0.5" y="0.5" width="335" height="218" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">ハイブリッドの組み立て</text>
-    <rect x="19" y="56" width="144" height="66" rx="8" fill="#e3eee4" stroke="none"/>
-    <text x="91" y="84" fill="#397c64" font-size="16" font-weight="750" text-anchor="middle">法規の認証</text>
-    <text x="91" y="107" fill="#526057" font-size="14" font-weight="600" text-anchor="middle">固定の条件と承認</text>
-    <path d="M91 122 L168 154" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="173" y="56" width="144" height="66" rx="8" fill="#edebf3" stroke="none"/>
-    <text x="245" y="84" fill="#61547e" font-size="16" font-weight="750" text-anchor="middle">HMIの画面改善</text>
-    <text x="245" y="107" fill="#526057" font-size="14" font-weight="600" text-anchor="middle">反復とフィードバック</text>
-    <path d="M245 122 L168 154" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="19" y="155" width="298" height="42" rx="7" fill="#fffef8" stroke="#d5d8cc"/>
-    <text x="168" y="182" fill="#212820" font-size="16" font-weight="740" text-anchor="middle">依存関係と判断範囲を統合する</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="266" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">混合型の計画を組み立てる</text>
+  <path d="M96 115 V126 Q96 143 168 155 V166" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="96" cy="80" r="19" fill="var(--blue-soft)"/><g transform="translate(86.5 70.5) scale(0.7916666666666666)"><path d="M12 2l8 4v5c0 5-4 8-8 11-4-3-8-6-8-11V6l8-4Zm-4 10 3 3 5-6" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="96" y="112" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">認証ゲート</text>
+  <text x="96" y="53" fill="var(--blue)" font-size="12" text-anchor="middle" font-weight="680">固定の要件</text>
+  <path d="M240 115 V126 Q240 143 168 155 V166" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="240" cy="80" r="19" fill="var(--purple-soft)"/><g transform="translate(230.5 70.5) scale(0.7916666666666666)"><path d="M20 9a8 8 0 0 0-14-3L3 9m0-5v5h5m-4 6a8 8 0 0 0 14 3l3-3m0 5v-5h-5" fill="none" stroke="var(--purple)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="240" y="112" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">HMI改善</text>
+  <text x="240" y="53" fill="var(--purple)" font-size="12" text-anchor="middle" font-weight="680">反復と検証</text>
+  <circle cx="168" cy="188" r="20" fill="var(--green-soft)"/><g transform="translate(156.0 176.0) scale(1.0)"><path d="M4 6h6m0 0v12m0-6h10m-10-6h10m-10 12h10" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="168" y="226" fill="var(--green)" font-size="16" text-anchor="middle" font-weight="750">依存と判断範囲を統合</text>
+  <text x="168" y="249" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">両者の接点を一つの計画で管理</text>
 </svg>

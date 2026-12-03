@@ -1,37 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="242" viewBox="0 0 336 242" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="289" viewBox="0 0 336 289" role="img" aria-labelledby="title description">
+  <title id="title">申請後の分かれ道</title>
+  <desc id="description">経験と研修の申請を提出。判断：監査の対象になった？。はい → 証明書類を提出。いいえ → 審査結果を確認</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#245c49"] { fill: #acd9c1; }
-      [fill="#e6eee3"] { fill: #2d4236; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">受験申請の流れ</title>
-  <desc id="description">案件と役割を棚卸し → 経験を英語で記述 → 監査の証明書類を準備 → PMIに提出・通知を確認</desc>
-  <rect x="0.5" y="0.5" width="335" height="241" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">受験申請の流れ</text>
-    <path d="M32 70 L32 205" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#e6eee3"/>
-    <text x="32" y="75" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">案件と役割を棚卸し</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#e6eee3"/>
-    <text x="32" y="120" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">経験を英語で記述</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#e6eee3"/>
-    <text x="32" y="165" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">監査の証明書類を準備</text>
-    <rect x="53" y="188" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="205" r="13" fill="#e6eee3"/>
-    <text x="32" y="210" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">4</text>
-    <text x="64" y="211" fill="#212820" font-size="16" font-weight="600" text-anchor="start">PMIに提出・通知を確認</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="288" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">申請後の分かれ道</text>
+  <circle cx="168" cy="78" r="20" fill="var(--blue-soft)"/><g transform="translate(156.0 66.0) scale(1.0)"><path d="M15 3H5v18h14V7l-4-4Zm0 0v5h4M8 11h7m-7 4h8m-8 3h4" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="168" y="113" fill="var(--ink)" font-size="14" text-anchor="middle" font-weight="640">経験と研修の申請を提出</text>
+  <path d="M168 122 V135" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M168 136 272 167 168 198 64 167Z" fill="var(--amber-soft)" stroke="var(--line)"/>
+  <text x="168" y="171" fill="var(--amber)" font-size="13" text-anchor="middle" font-weight="720">監査の対象になった？</text>
+  <path d="M109 182 Q75 197 75 216" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M227 182 Q261 197 261 216" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="58" y="202" fill="var(--green)" font-size="12" text-anchor="middle" font-weight="640">はい</text>
+  <text x="280" y="202" fill="var(--purple)" font-size="12" text-anchor="middle" font-weight="640">いいえ</text>
+  <circle cx="75" cy="236" r="17" fill="var(--green-soft)"/><g transform="translate(65.5 226.5) scale(0.7916666666666666)"><path d="M3 6h6l2 2h10v12H3zM3 11h18" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="261" cy="236" r="17" fill="var(--purple-soft)"/><g transform="translate(251.5 226.5) scale(0.7916666666666666)"><path d="M3 5h18v14H3zM3 6l9 7 9-7" fill="none" stroke="var(--purple)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="75" y="270" fill="var(--green)" font-size="13" text-anchor="middle" font-weight="640">証明書類を提出</text>
+  <text x="261" y="270" fill="var(--purple)" font-size="13" text-anchor="middle" font-weight="640">審査結果を確認</text>
 </svg>

@@ -1,32 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="215" viewBox="0 0 336 215" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="247" viewBox="0 0 336 247" role="img" aria-labelledby="title description">
+  <title id="title">ECOの出題配分</title>
+  <desc id="description">円の比率は人33%、プロセス41%、ビジネス環境26%。予測型は約40%、残りはアジャイル・ハイブリッド。</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#245c49"] { fill: #acd9c1; }
-      [fill="#397c64"] { fill: #9ad2b4; }
-      [fill="#526057"] { fill: #becbc0; }
-      [fill="#61547e"] { fill: #d2c3ed; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">2026年版 ECO の配分</title>
-  <desc id="description">人33%、プロセス41%、ビジネス環境26%。予測型は約40%。残りはアジャイル・ハイブリッド。</desc>
-  <rect x="0.5" y="0.5" width="335" height="214" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">2026年版 ECO の配分</text>
-    <rect x="19" y="54" width="96.34" height="17" rx="4" fill="#397c64" stroke="none"/>
-    <circle cx="27" cy="98" r="5" fill="#397c64"/>
-    <text x="42" y="103" fill="#212820" font-size="17" font-weight="600" text-anchor="start">人</text>
-    <text x="316" y="103" fill="#397c64" font-size="18" font-weight="760" text-anchor="end">33%</text>
-    <rect x="117.34" y="54" width="120.18" height="17" rx="4" fill="#245c49" stroke="none"/>
-    <circle cx="27" cy="130" r="5" fill="#245c49"/>
-    <text x="42" y="135" fill="#212820" font-size="17" font-weight="600" text-anchor="start">プロセス</text>
-    <text x="316" y="135" fill="#245c49" font-size="18" font-weight="760" text-anchor="end">41%</text>
-    <rect x="239.52" y="54" width="75.48" height="17" rx="4" fill="#61547e" stroke="none"/>
-    <circle cx="27" cy="162" r="5" fill="#61547e"/>
-    <text x="42" y="167" fill="#212820" font-size="17" font-weight="600" text-anchor="start">ビジネス環境</text>
-    <text x="316" y="167" fill="#61547e" font-size="18" font-weight="760" text-anchor="end">26%</text>
-    <text x="19" y="195" fill="#526057" font-size="14" font-weight="600" text-anchor="start">予測型 約40% ／ 他はアジャイル・混合型</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="246" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">ECOの出題配分</text>
+  <path d="M94.5 79.0 A44 44 0 0 1 132.3 142.8" fill="none" stroke="var(--green)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="168" cy="79" r="5" fill="var(--green)"/>
+  <text x="181" y="84" fill="var(--ink)" font-size="13" text-anchor="start" font-weight="640">人</text>
+  <text x="315" y="84" fill="var(--green)" font-size="16" text-anchor="end" font-weight="760">33%</text>
+  <path d="M130.8 145.5 A44 44 0 0 1 49.2 127.3" fill="none" stroke="var(--blue)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="168" cy="121" r="5" fill="var(--blue)"/>
+  <text x="181" y="126" fill="var(--ink)" font-size="13" text-anchor="start" font-weight="640">プロセス</text>
+  <text x="315" y="126" fill="var(--blue)" font-size="16" text-anchor="end" font-weight="760">41%</text>
+  <path d="M49.0 124.2 A44 44 0 0 1 91.5 79.0" fill="none" stroke="var(--purple)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="168" cy="163" r="5" fill="var(--purple)"/>
+  <text x="181" y="168" fill="var(--ink)" font-size="13" text-anchor="start" font-weight="640">ビジネス環境</text>
+  <text x="315" y="168" fill="var(--purple)" font-size="16" text-anchor="end" font-weight="760">26%</text>
+  <text x="93" y="121" fill="var(--ink)" font-size="15" text-anchor="middle" font-weight="760">ECO</text>
+  <text x="93" y="140" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">2026</text>
+  <path d="M21 201 H315" fill="none" stroke="var(--line)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="21" y="227" fill="var(--muted)" font-size="13" text-anchor="start" font-weight="640">予測型 約40% ／ 残りはアジャイル・混合型</text>
 </svg>

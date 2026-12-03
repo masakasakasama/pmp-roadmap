@@ -1,37 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="242" viewBox="0 0 336 242" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="211" viewBox="0 0 336 211" role="img" aria-labelledby="title description">
+  <title id="title">計画を実行につなぐ</title>
+  <desc id="description">計画、範囲と依存 → 実行、価値を届ける → 評価、偏差と原因 → 終了、受入と移管。指標で次の判断を変える</desc>
   <style>
-    @media (prefers-color-scheme: dark) {
-      [fill="#212820"] { fill: #edf2ec; }
-      [fill="#245c49"] { fill: #acd9c1; }
-      [fill="#e6eee3"] { fill: #2d4236; }
-      [fill="#f0f2e9"] { fill: #222e27; }
-      [fill="#fffef8"] { fill: #28382f; }
-      [stroke="#a7b7a9"] { stroke: #657c6d; }
-      [stroke="#d5d8cc"] { stroke: #48584d; }
-      [stroke="#d9ded3"] { stroke: #405246; }
+    svg {
+      --paper: #f7f8f3; --white: #fffef9; --ink: #23332a; --muted: #54665a;
+      --line: #c6d2c9; --link: #697e70;
+      --green: #20634d; --green-soft: #dcece4;
+      --blue: #325e8d; --blue-soft: #e0eaf7;
+      --amber: #8b530f; --amber-soft: #faecd2;
+      --purple: #654c87; --purple-soft: #ebe3f2;
+      --red: #985341; --red-soft: #f6e5df;
     }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #202c25; --white: #2b3a31; --ink: #eef4ed; --muted: #b2c4b6;
+        --line: #465a4d; --link: #8ba995;
+        --green: #97d7b8; --green-soft: #2c4438;
+        --blue: #a3cbf2; --blue-soft: #2a3e52;
+        --amber: #f2c485; --amber-soft: #493b28;
+        --purple: #d7bfea; --purple-soft: #3f344b;
+        --red: #f2baaa; --red-soft: #4b342e;
+      }
+    }
+    text { font-family: system-ui, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
   </style>
-  <title id="title">Process 41%｜プロセス</title>
-  <desc id="description">進め方と統合計画を選ぶ → 範囲・日程・品質・費用を管理 → 指標から進捗と価値を評価 → 受入と運用移管で閉じる</desc>
-  <rect x="0.5" y="0.5" width="335" height="241" rx="14" fill="#f0f2e9" stroke="#d5d8cc"/>
-  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans CJK JP', 'Yu Gothic', sans-serif">
-    <text x="19" y="34" fill="#212820" font-size="21" font-weight="740" text-anchor="start">Process 41%｜プロセス</text>
-    <path d="M32 70 L32 205" stroke="#a7b7a9" stroke-width="2" stroke-linecap="round"/>
-    <rect x="53" y="53" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="70" r="13" fill="#e6eee3"/>
-    <text x="32" y="75" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">1</text>
-    <text x="64" y="76" fill="#212820" font-size="16" font-weight="600" text-anchor="start">進め方と統合計画を選ぶ</text>
-    <rect x="53" y="98" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="115" r="13" fill="#e6eee3"/>
-    <text x="32" y="120" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">2</text>
-    <text x="64" y="121" fill="#212820" font-size="16" font-weight="600" text-anchor="start">範囲・日程・品質・費用を管理</text>
-    <rect x="53" y="143" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="160" r="13" fill="#e6eee3"/>
-    <text x="32" y="165" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">3</text>
-    <text x="64" y="166" fill="#212820" font-size="16" font-weight="600" text-anchor="start">指標から進捗と価値を評価</text>
-    <rect x="53" y="188" width="264" height="35" rx="7" fill="#fffef8" stroke="#d9ded3"/>
-    <circle cx="32" cy="205" r="13" fill="#e6eee3"/>
-    <text x="32" y="210" fill="#245c49" font-size="13" font-weight="760" text-anchor="middle">4</text>
-    <text x="64" y="211" fill="#212820" font-size="16" font-weight="600" text-anchor="start">受入と運用移管で閉じる</text>
-  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="m1 1 6 3-6 3" fill="none" stroke="var(--link)" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="335" height="210" rx="13" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="20" y="35" fill="var(--ink)" font-size="21" text-anchor="start" font-weight="770">計画を実行につなぐ</text>
+  <path d="M83 87 H108" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M155 87 H180" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M227 87 H252" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="60" cy="87" r="21" fill="var(--blue-soft)"/><g transform="translate(48.0 75.0) scale(1.0)"><path d="M4 6h6m0 0v12m0-6h10m-10-6h10m-10 12h10" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="60" y="129" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">計画</text>
+  <text x="60" y="150" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">範囲と依存</text>
+  <circle cx="132" cy="87" r="21" fill="var(--green-soft)"/><g transform="translate(120.0 75.0) scale(1.0)"><path d="M4 6l8-4 8 4v12l-8 4-8-4V6Zm0 0 8 4 8-4m-8 4v12" fill="none" stroke="var(--green)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="132" y="129" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">実行</text>
+  <text x="132" y="150" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">価値を届ける</text>
+  <circle cx="204" cy="87" r="21" fill="var(--purple-soft)"/><g transform="translate(192.0 75.0) scale(1.0)"><path d="M4 4v16h16M8 16v-3m4 3V9m4 7V6m4 10v-6" fill="none" stroke="var(--purple)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="204" y="129" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">評価</text>
+  <text x="204" y="150" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">偏差と原因</text>
+  <circle cx="276" cy="87" r="21" fill="var(--amber-soft)"/><g transform="translate(264.0 75.0) scale(1.0)"><path d="M5 12l5 5 9-10" fill="none" stroke="var(--amber)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="276" y="129" fill="var(--ink)" font-size="13" text-anchor="middle" font-weight="640">終了</text>
+  <text x="276" y="150" fill="var(--muted)" font-size="12" text-anchor="middle" font-weight="640">受入と移管</text>
+  <path d="M20 168 H316" fill="none" stroke="var(--line)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="168" y="193" fill="var(--green)" font-size="14" text-anchor="middle" font-weight="740">指標で次の判断を変える</text>
 </svg>
